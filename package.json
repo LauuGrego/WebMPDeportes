@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "dotenv": "^17.2.1",
-    "mongodb": "^6.19.0",
+    "mongodb": "^7.9.0",
     "xlsx": "^0.18.5"
   }
 }
